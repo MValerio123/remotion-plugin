@@ -1,0 +1,20 @@
+{
+  "name": "remotion-skill",
+  "owner": {
+    "name": "Marck"
+  },
+  "metadata": {
+    "description": "Remotion programmatic-video skill, packaged as an installable Claude Code plugin.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "remotion",
+      "source": "./plugins/remotion",
+      "description": "Build videos programmatically with Remotion (React + TypeScript). Compositions, sequences, transitions, frame animation, assets, and rendering.",
+      "version": "1.0.0",
+      "category": "media",
+      "strict": false
+    }
+  ]
+}

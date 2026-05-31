@@ -1,0 +1,10 @@
+{
+  "name": "remotion",
+  "version": "1.0.0",
+  "description": "Build videos programmatically with Remotion (React + TypeScript): compositions, sequences, transitions, frame-based animation with interpolate/spring, audio/video/image assets, and CLI or Lambda rendering. Grounded in Remotion's official LLM guidance.",
+  "author": {
+    "name": "Marck Valerio",
+    "email": "mvalerioinc@gmail.com"
+  },
+  "keywords": ["remotion", "video", "react", "animation", "rendering", "typescript"]
+}
